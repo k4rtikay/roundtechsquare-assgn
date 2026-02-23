@@ -9,6 +9,8 @@ import { TodoItem } from "@/components/website/todo-item";
 import { TodoForm } from "@/components/website/todo-form";
 import { PaginationFooter } from "@/components/website/pagination-footer";
 
+
+//I am using limit of 10 per page, and total pages as 20 as per the requirement.
 const LIMIT = 10;
 const TOTAL_PAGES = 20;
 
@@ -41,7 +43,7 @@ export default function Home() {
 
   return (
     <main className="flex flex-col gap-4 w-full justify-center items-center">
-      <h1 className="mt-4 text-xl md:text-2xl font-semibold tracking-wide">Hi, RoundTechSquare! 🎉</h1>
+      <h1 className="mt-8 text-xl md:text-2xl font-semibold tracking-wide">Hi, RoundTechSquare! 🎉</h1>
       <p className="text-sm text-muted-foreground tracking-wide">Here&apos;s a simple todo list.</p>
 
       <Card className="w-[320px] md:w-[480px] lg:w-[640px]">
