@@ -12,7 +12,7 @@ interface TodoFormProps {
 export function TodoForm({ onAdd }: TodoFormProps) {
     const [inputValue, setInputValue] = useState("");
 
-    const handleSubmit = (e: React.FormEvent) => {
+    const handleSubmit = (e: React.SubmitEvent) => {
         e.preventDefault();
         if (!inputValue.trim()) return;
         onAdd(inputValue.trim());

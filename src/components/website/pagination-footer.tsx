@@ -16,7 +16,7 @@ export function PaginationFooter({
 }: PaginationFooterProps) {
     return (
         <>
-            <div className="inline-flex gap-2 items-center font-medium text-sm text-muted-foreground tracking-wide">
+            <div suppressHydrationWarning className="inline-flex gap-2 items-center font-medium text-sm text-muted-foreground tracking-wide">
                 <Calendar className="size-4" /> {new Date().toLocaleDateString()}
             </div>
             <div className="flex items-center gap-2">
