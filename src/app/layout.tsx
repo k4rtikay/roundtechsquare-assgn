@@ -10,7 +10,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: "RoundTechSquare Assignment",
-  description: "",
+  description: "A todo list application built with TanStack Query",
 };
 
 export default function RootLayout({
