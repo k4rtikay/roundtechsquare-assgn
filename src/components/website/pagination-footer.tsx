@@ -1,3 +1,4 @@
+import { useState, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { ChevronLeft, ChevronRight, Calendar } from "lucide-react";
 
@@ -14,10 +15,17 @@ export function PaginationFooter({
     onPrevious,
     onNext,
 }: PaginationFooterProps) {
+    
+    const [currentDate, setCurrentDate] = useState("");
+
+    useEffect(() => {
+        setCurrentDate(new Date().toLocaleDateString());
+    }, []);
+
     return (
         <>
-            <div suppressHydrationWarning className="inline-flex gap-2 items-center font-medium text-sm text-muted-foreground tracking-wide">
-                <Calendar className="size-4" /> {new Date().toLocaleDateString()}
+            <div className="inline-flex gap-2 items-center font-medium text-sm text-muted-foreground tracking-wide">
+                <Calendar className="size-4" /> {currentDate}
             </div>
             <div className="flex items-center gap-2">
                 <span className="text-sm font-medium text-muted-foreground border rounded-md px-2 py-1 shadow-xs">
